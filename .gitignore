@@ -6,3 +6,9 @@ dist/
 *.log
 .DS_Store
 .claude/settings.local.json
+
+# internal tooling (kept private)
+CLAUDE.md
+AGENTS.md
+.claude/
+.github/copilot-instructions.md
